@@ -115,10 +115,10 @@ function renderProduct(products) {
     // map -> mapeia, percorre o array, pegando produto por produto
 }
 
-function searchProducts(){
-   const searchInput = document.getElementById('searchInput').value.toLowerCase()
+function searchProducts() {
+    const searchInput = document.getElementById('searchInput').value.toLowerCase()
 
-   const filteredProducts = products.filter(product => product.title.toLowerCase().includes(searchInput))
+    const filteredProducts = products.filter(product => product.title.toLowerCase().includes(searchInput))
 
     renderProduct(filteredProducts)
 }
